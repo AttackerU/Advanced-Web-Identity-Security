@@ -240,23 +240,6 @@ Authentic lab screenshots captured during local authorized testing are stored in
 
 ---
 
-### 5. Evidence Status Summary (Completed vs. Pending)
-
-| Evidence Area | Test Case | Status | Location / Expected File |
-| --- | --- | --- | --- |
-| **OWASP Juice Shop Lab Setup** | Lab Prep | **Captured** | `images/Screenshot 2026-12-19 224343.png` |
-| **SQL Injection Testing (Mutillidae II)** | `TC-03` | **Captured (7 screenshots)** | `images/SQL 1.jpg` – `images/sql 7.jpg` |
-| **XSS & CSRF Testing (Mutillidae II)** | `TC-04` | **Captured (8 screenshots)** | `images/xss 1.jpg` – `images/xss 7.jpg`, `images/xss8.jpg` |
-| **Wireshark HTTP vs. TLS Analysis** | `TC-06` (Network) | **Captured (2 screenshots)** | `images/Wireshark 1.jpg`, `images/wireshark 2.jpg` |
-| **Auth Security (MFA / Lockout / JWT)** | `TC-01` | Pending Manual Execution | `Web-API-Security/evidence/TC-01-auth-security.png` |
-| **Broken Access Control (Horizontal/Vertical)** | `TC-02` | Pending Manual Execution | `Web-API-Security/evidence/TC-02-broken-access-control.png` |
-| **API Authorization (Postman BOLA/BFLA)** | `TC-05` | Pending Manual Execution | `Web-API-Security/evidence/TC-05-api-authorization.png` |
-| **Session Cookies & Storage (DevTools)** | `TC-06` (Browser) | Pending Manual Execution | `Web-API-Security/evidence/TC-06-session-security.png` |
-| **Security Headers & ZAP Baseline Report** | `TC-07` | Pending Manual Execution | `Web-API-Security/evidence/TC-07-security-headers.png`, `ZAP-01-juiceshop-baseline.html` |
-| **Rate Limiting (Postman Runner)** | `TC-08` | Pending Manual Execution | `Web-API-Security/evidence/TC-08-rate-limiting.png` |
-
----
-
 ## Local Lab Installation & Safe Testing Instructions
 
 1. **Start OWASP Juice Shop bound strictly to loopback (`127.0.0.1`):**
